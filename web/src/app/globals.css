@@ -1,0 +1,25 @@
+/* Brand fonts and tokens and a small reset, shared by the shop and the dashboard.
+   Shop component styles live in (shop)/shop.css. */
+@font-face { font-family: "Cabinet Grotesk"; src: url("/fonts/cabinet-grotesk-700.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Cabinet Grotesk"; src: url("/fonts/cabinet-grotesk-800.woff2") format("woff2"); font-weight: 800; font-display: swap; }
+@font-face { font-family: "Satoshi"; src: url("/fonts/satoshi-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Satoshi"; src: url("/fonts/satoshi-500.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Satoshi"; src: url("/fonts/satoshi-700.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+
+:root {
+  color-scheme: light;
+  --blue: #3843d0; /* accent only: focus, selected states, links */
+  --ink: #0d0e26;
+  --sand: #f1efea; /* behind product pictures */
+  --hair: #e4e2dd;
+  --txt-2: #66676f;
+  --display: "Cabinet Grotesk", "Satoshi", system-ui, sans-serif;
+  --body: "Satoshi", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { background: #fff; color: var(--ink); font: 400 16px/1.55 var(--body); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+button, input, select, textarea { font: inherit; color: inherit; }
+:focus-visible { outline: 2.5px solid var(--blue); outline-offset: 3px; }

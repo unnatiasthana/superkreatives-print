@@ -1,0 +1,2300 @@
+{
+ "capturedAt": "2026-12-26",
+ "currency": "CAD",
+ "products": [
+  {
+   "slug": "tee-gildan-g500",
+   "category": "t-shirts",
+   "name": "Gildan Heavy Cotton T-Shirt",
+   "material": "100% preshrunk cotton",
+   "mode": "unit",
+   "colours": [
+    {
+     "name": "White",
+     "hex": "#FFFFFF"
+    },
+    {
+     "name": "Red",
+     "hex": "#b2000c"
+    },
+    {
+     "name": "Light Blue",
+     "hex": "#afc7da"
+    },
+    {
+     "name": "Maroon",
+     "hex": "#88353c"
+    },
+    {
+     "name": "Orange",
+     "hex": "#f68b3a"
+    },
+    {
+     "name": "Black",
+     "hex": "#000000"
+    },
+    {
+     "name": "Navy",
+     "hex": "#222953"
+    },
+    {
+     "name": "Gold",
+     "hex": "#FFD600"
+    },
+    {
+     "name": "Forest Green",
+     "hex": "#273b32"
+    },
+    {
+     "name": "Royal",
+     "hex": "#20419a"
+    },
+    {
+     "name": "Military Green",
+     "hex": "#414728"
+    },
+    {
+     "name": "Charcoal",
+     "hex": "#42474b"
+    },
+    {
+     "name": "Sand",
+     "hex": "#c5b9ac"
+    },
+    {
+     "name": "Purple",
+     "hex": "#4D2379"
+    },
+    {
+     "name": "Kiwi",
+     "hex": "#8AA140"
+    },
+    {
+     "name": "Dark Heather",
+     "hex": "#676769"
+    },
+    {
+     "name": "Dark Chocolate",
+     "hex": "#372E2C"
+    },
+    {
+     "name": "Irish Green",
+     "hex": "#026D07"
+    },
+    {
+     "name": "Yellow Haze",
+     "hex": "#EEE8A0"
+    },
+    {
+     "name": "Light Pink",
+     "hex": "#FFE4E4"
+    },
+    {
+     "name": "Sport Grey",
+     "hex": "#97999b"
+    }
+   ],
+   "turnaround": "3 - 5 Business Days",
+   "sourceUrl": "https://sinalite.com/en_ca/apparel/men-s-clothing/t-shirts/gildan-adult-heavy-cotton-8-8-oz-lin-yd-t-shirt-g500.html",
+   "optionLabels": [
+    "Size"
+   ],
+   "variants": [
+    {
+     "options": [
+      "S"
+     ],
+     "qty": 1,
+     "regularCents": 1313,
+     "accountCents": 1050
+    },
+    {
+     "options": [
+      "M"
+     ],
+     "qty": 1,
+     "regularCents": 1313,
+     "accountCents": 1050
+    },
+    {
+     "options": [
+      "L"
+     ],
+     "qty": 1,
+     "regularCents": 1313,
+     "accountCents": 1050
+    },
+    {
+     "options": [
+      "XL"
+     ],
+     "qty": 1,
+     "regularCents": 1313,
+     "accountCents": 1050
+    },
+    {
+     "options": [
+      "2XL"
+     ],
+     "qty": 1,
+     "regularCents": 1599,
+     "accountCents": 1279
+    },
+    {
+     "options": [
+      "3XL"
+     ],
+     "qty": 1,
+     "regularCents": 1826,
+     "accountCents": 1461
+    },
+    {
+     "options": [
+      "4XL"
+     ],
+     "qty": 1,
+     "regularCents": 1826,
+     "accountCents": 1461
+    },
+    {
+     "options": [
+      "5XL"
+     ],
+     "qty": 1,
+     "regularCents": 1826,
+     "accountCents": 1461
+    }
+   ]
+  },
+  {
+   "slug": "tee-gildan-g640",
+   "category": "t-shirts",
+   "name": "Gildan Softstyle T-Shirt",
+   "material": "100% preshrunk ringspun cotton",
+   "mode": "unit",
+   "colours": [
+    {
+     "name": "White",
+     "hex": "#FFFFFF"
+    },
+    {
+     "name": "Red",
+     "hex": "#b2000c"
+    },
+    {
+     "name": "Light Blue",
+     "hex": "#afc7da"
+    },
+    {
+     "name": "Maroon",
+     "hex": "#88353c"
+    },
+    {
+     "name": "Orange",
+     "hex": "#f68b3a"
+    },
+    {
+     "name": "Black",
+     "hex": "#000000"
+    },
+    {
+     "name": "Navy",
+     "hex": "#222953"
+    },
+    {
+     "name": "Royal",
+     "hex": "#20419a"
+    },
+    {
+     "name": "Military Green",
+     "hex": "#414728"
+    },
+    {
+     "name": "Charcoal",
+     "hex": "#42474b"
+    },
+    {
+     "name": "Daisy",
+     "hex": "#fed141"
+    },
+    {
+     "name": "Heather Royal",
+     "hex": "#5698ee"
+    },
+    {
+     "name": "Purple",
+     "hex": "#4D2379"
+    },
+    {
+     "name": "Dark Heather",
+     "hex": "#676769"
+    },
+    {
+     "name": "Dark Chocolate",
+     "hex": "#372E2C"
+    },
+    {
+     "name": "Irish Green",
+     "hex": "#026D07"
+    },
+    {
+     "name": "Heather Navy",
+     "hex": "#222953"
+    },
+    {
+     "name": "Rs Sport Grey",
+     "hex": "#97999b"
+    },
+    {
+     "name": "Heather Red",
+     "hex": "#de3755"
+    },
+    {
+     "name": "Cornsilk",
+     "hex": "#fcdca3"
+    }
+   ],
+   "turnaround": "3 - 5 Business Days",
+   "sourceUrl": "https://sinalite.com/en_ca/apparel/men-s-clothing/t-shirts/gildan-adult-softstyle-7-5-oz-lin-yd-t-shirt-g640.html",
+   "optionLabels": [
+    "Size"
+   ],
+   "variants": [
+    {
+     "options": [
+      "S"
+     ],
+     "qty": 1,
+     "regularCents": 1561,
+     "accountCents": 1249
+    },
+    {
+     "options": [
+      "M"
+     ],
+     "qty": 1,
+     "regularCents": 1561,
+     "accountCents": 1249
+    },
+    {
+     "options": [
+      "L"
+     ],
+     "qty": 1,
+     "regularCents": 1561,
+     "accountCents": 1249
+    },
+    {
+     "options": [
+      "XL"
+     ],
+     "qty": 1,
+     "regularCents": 1561,
+     "accountCents": 1249
+    },
+    {
+     "options": [
+      "2XL"
+     ],
+     "qty": 1,
+     "regularCents": 1887,
+     "accountCents": 1510
+    },
+    {
+     "options": [
+      "3XL"
+     ],
+     "qty": 1,
+     "regularCents": 2054,
+     "accountCents": 1643
+    }
+   ]
+  },
+  {
+   "slug": "tee-bella-3001",
+   "category": "t-shirts",
+   "name": "Bella + Canvas Jersey T-Shirt",
+   "material": "100% airlume combed and ringspun cotton",
+   "mode": "unit",
+   "colours": [
+    {
+     "name": "White",
+     "hex": "#FFFFFF"
+    },
+    {
+     "name": "Red",
+     "hex": "#b2000c"
+    },
+    {
+     "name": "Yellow",
+     "hex": "#F7E859"
+    },
+    {
+     "name": "Silver",
+     "hex": "#D6D6D6"
+    },
+    {
+     "name": "Team Purple",
+     "hex": "#67365f"
+    },
+    {
+     "name": "Aqua",
+     "hex": "#4f99c8"
+    },
+    {
+     "name": "Maroon",
+     "hex": "#88353c"
+    },
+    {
+     "name": "Asphalt",
+     "hex": "#616b6d"
+    },
+    {
+     "name": "Natural",
+     "hex": "#E6D8B2"
+    },
+    {
+     "name": "Brown",
+     "hex": "#3d2f2a"
+    },
+    {
+     "name": "Orange",
+     "hex": "#f68b3a"
+    },
+    {
+     "name": "Black",
+     "hex": "#000000"
+    },
+    {
+     "name": "True Royal",
+     "hex": "#0061a5"
+    },
+    {
+     "name": "Navy",
+     "hex": "#222953"
+    },
+    {
+     "name": "Baby Blue",
+     "hex": "#82B9FF"
+    },
+    {
+     "name": "Kelly",
+     "hex": "#009A63"
+    },
+    {
+     "name": "Turquoise",
+     "hex": "#088cbe"
+    },
+    {
+     "name": "Soft Cream",
+     "hex": "#e2d2b8"
+    },
+    {
+     "name": "Ash",
+     "hex": "#DFE1E5"
+    },
+    {
+     "name": "Gold",
+     "hex": "#FFD600"
+    },
+    {
+     "name": "Pink",
+     "hex": "#F7B4C1"
+    },
+    {
+     "name": "Dark Grey",
+     "hex": "#696666"
+    }
+   ],
+   "turnaround": "3 - 5 Business Days",
+   "sourceUrl": "https://sinalite.com/en_ca/apparel/men-s-clothing/t-shirts/bella-canvas-unisex-jersey-t-shirt-3001c.html",
+   "optionLabels": [
+    "Size"
+   ],
+   "variants": [
+    {
+     "options": [
+      "S"
+     ],
+     "qty": 1,
+     "regularCents": 2024,
+     "accountCents": 1619
+    },
+    {
+     "options": [
+      "M"
+     ],
+     "qty": 1,
+     "regularCents": 2024,
+     "accountCents": 1619
+    },
+    {
+     "options": [
+      "L"
+     ],
+     "qty": 1,
+     "regularCents": 2024,
+     "accountCents": 1619
+    },
+    {
+     "options": [
+      "XL"
+     ],
+     "qty": 1,
+     "regularCents": 2024,
+     "accountCents": 1619
+    },
+    {
+     "options": [
+      "2XL"
+     ],
+     "qty": 1,
+     "regularCents": 2420,
+     "accountCents": 1936
+    },
+    {
+     "options": [
+      "3XL"
+     ],
+     "qty": 1,
+     "regularCents": 2721,
+     "accountCents": 2177
+    }
+   ]
+  },
+  {
+   "slug": "tee-bella-3413",
+   "category": "t-shirts",
+   "name": "Bella + Canvas Triblend T-Shirt",
+   "material": "50% polyester, 25% cotton, 25% rayon",
+   "mode": "unit",
+   "colours": [
+    {
+     "name": "Red Triblend",
+     "hex": "#d43134"
+    },
+    {
+     "name": "Steel Blu Trblnd",
+     "hex": "#5e94b3"
+    },
+    {
+     "name": "Cardinal Trblnd",
+     "hex": "#85293f"
+    },
+    {
+     "name": "Green Triblend",
+     "hex": "#6b9c83"
+    },
+    {
+     "name": "Char-black Trib",
+     "hex": "#827F77"
+    },
+    {
+     "name": "Grey Triblend",
+     "hex": "#6A6A6B"
+    },
+    {
+     "name": "Navy Triblend",
+     "hex": "#222953"
+    },
+    {
+     "name": "Wht Flck Trblnd",
+     "hex": "#FFFFFF"
+    },
+    {
+     "name": "Blk Hthr Triblnd",
+     "hex": "#000000"
+    },
+    {
+     "name": "Olive Triblend",
+     "hex": "#61714c"
+    },
+    {
+     "name": "Maroon Triblend",
+     "hex": "#7C0005"
+    },
+    {
+     "name": "True Royal Trbln",
+     "hex": "#285FA2"
+    },
+    {
+     "name": "Ath Grey Trblnd",
+     "hex": "#999999"
+    }
+   ],
+   "turnaround": "3 - 5 Business Days",
+   "sourceUrl": "https://sinalite.com/en_ca/apparel/men-s-clothing/t-shirts/bella-canvas-unisex-triblend-t-shirt-3413c.html",
+   "optionLabels": [
+    "Size"
+   ],
+   "variants": [
+    {
+     "options": [
+      "S"
+     ],
+     "qty": 1,
+     "regularCents": 2420,
+     "accountCents": 1936
+    },
+    {
+     "options": [
+      "M"
+     ],
+     "qty": 1,
+     "regularCents": 2420,
+     "accountCents": 1936
+    },
+    {
+     "options": [
+      "L"
+     ],
+     "qty": 1,
+     "regularCents": 2420,
+     "accountCents": 1936
+    },
+    {
+     "options": [
+      "XL"
+     ],
+     "qty": 1,
+     "regularCents": 2420,
+     "accountCents": 1936
+    },
+    {
+     "options": [
+      "2XL"
+     ],
+     "qty": 1,
+     "regularCents": 2874,
+     "accountCents": 2299
+    }
+   ]
+  },
+  {
+   "slug": "hoodie-gildan-g185",
+   "category": "hoodies",
+   "name": "Gildan Heavy Blend Hoodie",
+   "material": "50% cotton, 50% polyester",
+   "mode": "unit",
+   "colours": [
+    {
+     "name": "White",
+     "hex": "#FFFFFF"
+    },
+    {
+     "name": "Red",
+     "hex": "#b2000c"
+    },
+    {
+     "name": "Light Blue",
+     "hex": "#afc7da"
+    },
+    {
+     "name": "Maroon",
+     "hex": "#88353c"
+    },
+    {
+     "name": "Black",
+     "hex": "#000000"
+    },
+    {
+     "name": "Navy",
+     "hex": "#222953"
+    },
+    {
+     "name": "Ash",
+     "hex": "#DFE1E5"
+    },
+    {
+     "name": "Forest Green",
+     "hex": "#273b32"
+    },
+    {
+     "name": "Royal",
+     "hex": "#20419a"
+    },
+    {
+     "name": "Military Green",
+     "hex": "#414728"
+    },
+    {
+     "name": "Charcoal",
+     "hex": "#42474b"
+    },
+    {
+     "name": "Sand",
+     "hex": "#c5b9ac"
+    },
+    {
+     "name": "Dark Heather",
+     "hex": "#676769"
+    },
+    {
+     "name": "Dark Chocolate",
+     "hex": "#372E2C"
+    },
+    {
+     "name": "Irish Green",
+     "hex": "#026D07"
+    },
+    {
+     "name": "Light Pink",
+     "hex": "#FFE4E4"
+    },
+    {
+     "name": "Carolina Blue",
+     "hex": "#6299DD"
+    },
+    {
+     "name": "Sport Grey",
+     "hex": "#97999b"
+    }
+   ],
+   "turnaround": "3 - 5 Business Days",
+   "sourceUrl": "https://sinalite.com/en_ca/apparel/men-s-clothing/hoodies.html",
+   "optionLabels": [
+    "Size"
+   ],
+   "variants": [
+    {
+     "options": [
+      "S"
+     ],
+     "qty": 1,
+     "regularCents": 3266,
+     "accountCents": 2613
+    },
+    {
+     "options": [
+      "M"
+     ],
+     "qty": 1,
+     "regularCents": 3266,
+     "accountCents": 2613
+    },
+    {
+     "options": [
+      "L"
+     ],
+     "qty": 1,
+     "regularCents": 3266,
+     "accountCents": 2613
+    },
+    {
+     "options": [
+      "XL"
+     ],
+     "qty": 1,
+     "regularCents": 3266,
+     "accountCents": 2613
+    },
+    {
+     "options": [
+      "2XL"
+     ],
+     "qty": 1,
+     "regularCents": 3740,
+     "accountCents": 2992
+    }
+   ]
+  },
+  {
+   "slug": "cap-atc-c130",
+   "category": "caps",
+   "name": "ATC Everyday Cotton Cap",
+   "material": "100% cotton twill, embroidered",
+   "mode": "unit",
+   "colours": [
+    {
+     "name": "White",
+     "hex": "#FFFFFF"
+    },
+    {
+     "name": "Red",
+     "hex": "#b2000c"
+    },
+    {
+     "name": "Black",
+     "hex": "#000000"
+    },
+    {
+     "name": "Navy",
+     "hex": "#222953"
+    },
+    {
+     "name": "Coal Grey",
+     "hex": "#65696D"
+    }
+   ],
+   "turnaround": "3 - 5 Business Days",
+   "sourceUrl": "https://sinalite.com/en_ca/apparel/headwear/embroidered-hats/atctm-c130.html",
+   "optionLabels": [
+    "Size"
+   ],
+   "setupFee": {
+    "label": "One-time embroidery setup",
+    "regularCents": 1055,
+    "accountCents": null
+   },
+   "variants": [
+    {
+     "options": [
+      "One size fits all"
+     ],
+     "qty": 1,
+     "regularCents": 1008,
+     "accountCents": 806
+    }
+   ]
+  },
+  {
+   "slug": "cap-yupoong-6606",
+   "category": "caps",
+   "name": "Yupoong Retro Trucker Cap",
+   "material": "65% polyester, 35% cotton, mesh back, embroidered",
+   "mode": "unit",
+   "colours": [
+    {
+     "name": "White",
+     "hex": "#FFFFFF"
+    },
+    {
+     "name": "Red",
+     "hex": "#b2000c"
+    },
+    {
+     "name": "Black",
+     "hex": "#000000"
+    },
+    {
+     "name": "Navy",
+     "hex": "#222953"
+    },
+    {
+     "name": "Pink",
+     "hex": "#F7B4C1"
+    },
+    {
+     "name": "Charcoal",
+     "hex": "#42474b"
+    }
+   ],
+   "turnaround": "3 - 5 Business Days",
+   "sourceUrl": "https://sinalite.com/en_ca/apparel/headwear/embroidered-hats/yupoong-6606.html",
+   "optionLabels": [
+    "Size"
+   ],
+   "setupFee": {
+    "label": "One-time embroidery setup",
+    "regularCents": 1055,
+    "accountCents": null
+   },
+   "variants": [
+    {
+     "options": [
+      "One size fits all"
+     ],
+     "qty": 1,
+     "regularCents": 1730,
+     "accountCents": 1557
+    }
+   ]
+  },
+  {
+   "slug": "cap-yupoong-6006",
+   "category": "caps",
+   "name": "Yupoong Classic Trucker Cap",
+   "material": "65% polyester, 35% cotton, mesh back, embroidered",
+   "mode": "unit",
+   "colours": [
+    {
+     "name": "White",
+     "hex": "#FFFFFF"
+    },
+    {
+     "name": "Red",
+     "hex": "#b2000c"
+    },
+    {
+     "name": "Black",
+     "hex": "#000000"
+    },
+    {
+     "name": "Navy",
+     "hex": "#222953"
+    },
+    {
+     "name": "Pink",
+     "hex": "#F7B4C1"
+    },
+    {
+     "name": "Charcoal",
+     "hex": "#42474b"
+    }
+   ],
+   "turnaround": "3 - 5 Business Days",
+   "sourceUrl": "https://sinalite.com/en_ca/apparel/headwear/embroidered-hats/yupoong-6006.html",
+   "optionLabels": [
+    "Size"
+   ],
+   "setupFee": {
+    "label": "One-time embroidery setup",
+    "regularCents": 1055,
+    "accountCents": null
+   },
+   "variants": [
+    {
+     "options": [
+      "One size fits all"
+     ],
+     "qty": 1,
+     "regularCents": 1790,
+     "accountCents": 1611
+    }
+   ]
+  },
+  {
+   "slug": "cap-yupoong-6245cm",
+   "category": "caps",
+   "name": "Yupoong Cotton Dad Cap",
+   "material": "100% cotton twill, embroidered",
+   "mode": "unit",
+   "colours": [
+    {
+     "name": "Light Blue",
+     "hex": "#afc7da"
+    },
+    {
+     "name": "Orange",
+     "hex": "#f68b3a"
+    },
+    {
+     "name": "Black",
+     "hex": "#000000"
+    },
+    {
+     "name": "Dark Grey",
+     "hex": "#696666"
+    },
+    {
+     "name": "Cranberry",
+     "hex": "#9B0032"
+    },
+    {
+     "name": "Green Camo",
+     "hex": "#626957"
+    }
+   ],
+   "turnaround": "3 - 5 Business Days",
+   "sourceUrl": "https://sinalite.com/en_ca/apparel/headwear/embroidered-hats/yupoong-6245cm.html",
+   "optionLabels": [
+    "Size"
+   ],
+   "setupFee": {
+    "label": "One-time embroidery setup",
+    "regularCents": 1055,
+    "accountCents": null
+   },
+   "variants": [
+    {
+     "options": [
+      "One size fits all"
+     ],
+     "qty": 1,
+     "regularCents": 1990,
+     "accountCents": 1791
+    }
+   ]
+  },
+  {
+   "slug": "cap-yupoong-6089",
+   "category": "caps",
+   "name": "Yupoong Flat Visor Snapback",
+   "material": "80% acrylic, 20% wool, embroidered",
+   "mode": "unit",
+   "colours": [
+    {
+     "name": "Red",
+     "hex": "#b2000c"
+    },
+    {
+     "name": "Natural",
+     "hex": "#E6D8B2"
+    },
+    {
+     "name": "Black",
+     "hex": "#000000"
+    },
+    {
+     "name": "Navy",
+     "hex": "#222953"
+    },
+    {
+     "name": "Dark Grey",
+     "hex": "#696666"
+    },
+    {
+     "name": "Royal",
+     "hex": "#20419a"
+    },
+    {
+     "name": "Heather Grey",
+     "hex": "#B0B0B2"
+    }
+   ],
+   "turnaround": "3 - 5 Business Days",
+   "sourceUrl": "https://sinalite.com/en_ca/apparel/headwear/embroidered-hats/yupoong-6089.html",
+   "optionLabels": [
+    "Size"
+   ],
+   "setupFee": {
+    "label": "One-time embroidery setup",
+    "regularCents": 1055,
+    "accountCents": null
+   },
+   "variants": [
+    {
+     "options": [
+      "One size fits all"
+     ],
+     "qty": 1,
+     "regularCents": 2085,
+     "accountCents": 1877
+    }
+   ]
+  },
+  {
+   "slug": "cap-flexfit-6277",
+   "category": "caps",
+   "name": "Flexfit Fitted Cap",
+   "material": "63% polyester, 34% cotton, 3% spandex, embroidered",
+   "mode": "unit",
+   "colours": [
+    {
+     "name": "White",
+     "hex": "#FFFFFF"
+    },
+    {
+     "name": "Red",
+     "hex": "#b2000c"
+    },
+    {
+     "name": "Maroon",
+     "hex": "#88353c"
+    },
+    {
+     "name": "Olive",
+     "hex": "#61714c"
+    },
+    {
+     "name": "Orange",
+     "hex": "#f68b3a"
+    },
+    {
+     "name": "Black",
+     "hex": "#000000"
+    },
+    {
+     "name": "Navy",
+     "hex": "#222953"
+    },
+    {
+     "name": "Dark Grey",
+     "hex": "#696666"
+    },
+    {
+     "name": "Royal",
+     "hex": "#20419a"
+    },
+    {
+     "name": "Dark Navy",
+     "hex": "#1C2232"
+    },
+    {
+     "name": "Spruce",
+     "hex": "#28571d"
+    },
+    {
+     "name": "Grey",
+     "hex": "#a19f9f"
+    }
+   ],
+   "turnaround": "3 - 5 Business Days",
+   "sourceUrl": "https://sinalite.com/en_ca/apparel/headwear/embroidered-hats/flexfit-6277.html",
+   "optionLabels": [
+    "Size"
+   ],
+   "setupFee": {
+    "label": "One-time embroidery setup",
+    "regularCents": 1055,
+    "accountCents": null
+   },
+   "variants": [
+    {
+     "options": [
+      "S/M"
+     ],
+     "qty": 1,
+     "regularCents": 2347,
+     "accountCents": 2112
+    },
+    {
+     "options": [
+      "L/XL"
+     ],
+     "qty": 1,
+     "regularCents": 2347,
+     "accountCents": 2112
+    }
+   ]
+  },
+  {
+   "slug": "bottle-17oz",
+   "category": "bottles",
+   "name": "17oz Stainless Steel Bottle",
+   "material": "Stainless steel",
+   "mode": "unit",
+   "colours": [
+    {
+     "name": "White",
+     "hex": "#FFFFFF"
+    }
+   ],
+   "turnaround": "2 - 5 Business Days",
+   "sourceUrl": "https://sinalite.com/en_ca/promotional-products/bottles/17oz-stainless-steel-bottle.html",
+   "optionLabels": [
+    "Size"
+   ],
+   "variants": [
+    {
+     "options": [
+      "17 oz"
+     ],
+     "qty": 1,
+     "regularCents": 2251,
+     "accountCents": 1463
+    }
+   ]
+  },
+  {
+   "slug": "tumbler-20oz",
+   "category": "tumblers",
+   "name": "20oz Insulated Tumbler",
+   "material": "Double-wall",
+   "mode": "unit",
+   "colours": [
+    {
+     "name": "White",
+     "hex": "#FFFFFF"
+    }
+   ],
+   "turnaround": "2 - 5 Business Days",
+   "sourceUrl": "https://sinalite.com/en_ca/promotional-products/tumblers/20-oz-tumbler.html",
+   "optionLabels": [
+    "Size"
+   ],
+   "variants": [
+    {
+     "options": [
+      "20 oz"
+     ],
+     "qty": 1,
+     "regularCents": 2263,
+     "accountCents": 1471
+    }
+   ]
+  },
+  {
+   "slug": "keychain-pu-leather",
+   "category": "keychains",
+   "name": "PU Leather Keychains (Pack of 10)",
+   "material": "PU leather, 1.6 x 2.9 in",
+   "mode": "unit",
+   "colours": [],
+   "turnaround": "2 - 5 Business Days",
+   "sourceUrl": "https://sinalite.com/en_ca/promotional-products/keychains/keychain.html",
+   "optionLabels": [
+    "Pack"
+   ],
+   "variants": [
+    {
+     "options": [
+      "Pack of 10, 1 side"
+     ],
+     "qty": 1,
+     "regularCents": 4967,
+     "accountCents": 3974
+    }
+   ]
+  },
+  {
+   "slug": "notepads",
+   "category": "notepads",
+   "name": "Branded Notepads",
+   "material": "60lb uncoated, 14pt backing",
+   "mode": "batch",
+   "colours": [],
+   "turnaround": "4 - 5 Business Days",
+   "sourceUrl": "https://sinalite.com/en_ca/stationery/notepads/60lb-uncoated-25pgs.html",
+   "optionLabels": [
+    "Pages",
+    "Size"
+   ],
+   "variants": [
+    {
+     "options": [
+      "25 pages",
+      "4 x 6 in"
+     ],
+     "qty": 25,
+     "regularCents": 13900,
+     "accountCents": 11120
+    },
+    {
+     "options": [
+      "25 pages",
+      "4 x 6 in"
+     ],
+     "qty": 50,
+     "regularCents": 17305,
+     "accountCents": 13844
+    },
+    {
+     "options": [
+      "25 pages",
+      "4 x 6 in"
+     ],
+     "qty": 100,
+     "regularCents": 25598,
+     "accountCents": 20478
+    },
+    {
+     "options": [
+      "25 pages",
+      "4 x 6 in"
+     ],
+     "qty": 250,
+     "regularCents": 43820,
+     "accountCents": 35056
+    },
+    {
+     "options": [
+      "25 pages",
+      "4 x 6 in"
+     ],
+     "qty": 500,
+     "regularCents": 57700,
+     "accountCents": 46160
+    },
+    {
+     "options": [
+      "25 pages",
+      "4 x 6 in"
+     ],
+     "qty": 1000,
+     "regularCents": 85320,
+     "accountCents": 68256
+    },
+    {
+     "options": [
+      "25 pages",
+      "4.25 x 5.5 in"
+     ],
+     "qty": 25,
+     "regularCents": 13072,
+     "accountCents": 10458
+    },
+    {
+     "options": [
+      "25 pages",
+      "4.25 x 5.5 in"
+     ],
+     "qty": 50,
+     "regularCents": 15597,
+     "accountCents": 12478
+    },
+    {
+     "options": [
+      "25 pages",
+      "4.25 x 5.5 in"
+     ],
+     "qty": 100,
+     "regularCents": 22133,
+     "accountCents": 17706
+    },
+    {
+     "options": [
+      "25 pages",
+      "4.25 x 5.5 in"
+     ],
+     "qty": 250,
+     "regularCents": 41890,
+     "accountCents": 33512
+    },
+    {
+     "options": [
+      "25 pages",
+      "4.25 x 5.5 in"
+     ],
+     "qty": 500,
+     "regularCents": 57635,
+     "accountCents": 46108
+    },
+    {
+     "options": [
+      "25 pages",
+      "4.25 x 5.5 in"
+     ],
+     "qty": 1000,
+     "regularCents": 85260,
+     "accountCents": 68208
+    },
+    {
+     "options": [
+      "25 pages",
+      "5.5 x 8.5 in"
+     ],
+     "qty": 25,
+     "regularCents": 14822,
+     "accountCents": 11858
+    },
+    {
+     "options": [
+      "25 pages",
+      "5.5 x 8.5 in"
+     ],
+     "qty": 50,
+     "regularCents": 19673,
+     "accountCents": 15738
+    },
+    {
+     "options": [
+      "25 pages",
+      "5.5 x 8.5 in"
+     ],
+     "qty": 100,
+     "regularCents": 30786,
+     "accountCents": 24629
+    },
+    {
+     "options": [
+      "25 pages",
+      "5.5 x 8.5 in"
+     ],
+     "qty": 250,
+     "regularCents": 45555,
+     "accountCents": 36444
+    },
+    {
+     "options": [
+      "25 pages",
+      "5.5 x 8.5 in"
+     ],
+     "qty": 500,
+     "regularCents": 62530,
+     "accountCents": 50024
+    },
+    {
+     "options": [
+      "25 pages",
+      "5.5 x 8.5 in"
+     ],
+     "qty": 1000,
+     "regularCents": 96490,
+     "accountCents": 77192
+    },
+    {
+     "options": [
+      "25 pages",
+      "8.5 x 11 in"
+     ],
+     "qty": 25,
+     "regularCents": 15602,
+     "accountCents": 12482
+    },
+    {
+     "options": [
+      "25 pages",
+      "8.5 x 11 in"
+     ],
+     "qty": 50,
+     "regularCents": 20709,
+     "accountCents": 16567
+    },
+    {
+     "options": [
+      "25 pages",
+      "8.5 x 11 in"
+     ],
+     "qty": 100,
+     "regularCents": 32406,
+     "accountCents": 25925
+    },
+    {
+     "options": [
+      "25 pages",
+      "8.5 x 11 in"
+     ],
+     "qty": 250,
+     "regularCents": 47952,
+     "accountCents": 38362
+    },
+    {
+     "options": [
+      "25 pages",
+      "8.5 x 11 in"
+     ],
+     "qty": 500,
+     "regularCents": 68990,
+     "accountCents": 55192
+    },
+    {
+     "options": [
+      "25 pages",
+      "8.5 x 11 in"
+     ],
+     "qty": 1000,
+     "regularCents": 119320,
+     "accountCents": 95456
+    },
+    {
+     "options": [
+      "50 pages",
+      "4 x 6 in"
+     ],
+     "qty": 25,
+     "regularCents": 16022,
+     "accountCents": 12818
+    },
+    {
+     "options": [
+      "50 pages",
+      "4 x 6 in"
+     ],
+     "qty": 50,
+     "regularCents": 22327,
+     "accountCents": 17862
+    },
+    {
+     "options": [
+      "50 pages",
+      "4 x 6 in"
+     ],
+     "qty": 100,
+     "regularCents": 35331,
+     "accountCents": 28265
+    },
+    {
+     "options": [
+      "50 pages",
+      "4 x 6 in"
+     ],
+     "qty": 250,
+     "regularCents": 46548,
+     "accountCents": 37238
+    },
+    {
+     "options": [
+      "50 pages",
+      "4 x 6 in"
+     ],
+     "qty": 500,
+     "regularCents": 65245,
+     "accountCents": 52196
+    },
+    {
+     "options": [
+      "50 pages",
+      "4 x 6 in"
+     ],
+     "qty": 1000,
+     "regularCents": 102640,
+     "accountCents": 82112
+    },
+    {
+     "options": [
+      "50 pages",
+      "4.25 x 5.5 in"
+     ],
+     "qty": 25,
+     "regularCents": 14447,
+     "accountCents": 11558
+    },
+    {
+     "options": [
+      "50 pages",
+      "4.25 x 5.5 in"
+     ],
+     "qty": 50,
+     "regularCents": 19175,
+     "accountCents": 15340
+    },
+    {
+     "options": [
+      "50 pages",
+      "4.25 x 5.5 in"
+     ],
+     "qty": 100,
+     "regularCents": 30006,
+     "accountCents": 24005
+    },
+    {
+     "options": [
+      "50 pages",
+      "4.25 x 5.5 in"
+     ],
+     "qty": 250,
+     "regularCents": 46548,
+     "accountCents": 37238
+    },
+    {
+     "options": [
+      "50 pages",
+      "4.25 x 5.5 in"
+     ],
+     "qty": 500,
+     "regularCents": 65245,
+     "accountCents": 52196
+    },
+    {
+     "options": [
+      "50 pages",
+      "4.25 x 5.5 in"
+     ],
+     "qty": 1000,
+     "regularCents": 102640,
+     "accountCents": 82112
+    },
+    {
+     "options": [
+      "50 pages",
+      "5.5 x 8.5 in"
+     ],
+     "qty": 25,
+     "regularCents": 19175,
+     "accountCents": 15340
+    },
+    {
+     "options": [
+      "50 pages",
+      "5.5 x 8.5 in"
+     ],
+     "qty": 50,
+     "regularCents": 28631,
+     "accountCents": 22905
+    },
+    {
+     "options": [
+      "50 pages",
+      "5.5 x 8.5 in"
+     ],
+     "qty": 100,
+     "regularCents": 38339,
+     "accountCents": 30671
+    },
+    {
+     "options": [
+      "50 pages",
+      "5.5 x 8.5 in"
+     ],
+     "qty": 250,
+     "regularCents": 54070,
+     "accountCents": 43256
+    },
+    {
+     "options": [
+      "50 pages",
+      "5.5 x 8.5 in"
+     ],
+     "qty": 500,
+     "regularCents": 80290,
+     "accountCents": 64232
+    },
+    {
+     "options": [
+      "50 pages",
+      "5.5 x 8.5 in"
+     ],
+     "qty": 1000,
+     "regularCents": 132730,
+     "accountCents": 106184
+    },
+    {
+     "options": [
+      "50 pages",
+      "8.5 x 11 in"
+     ],
+     "qty": 25,
+     "regularCents": 28630,
+     "accountCents": 22904
+    },
+    {
+     "options": [
+      "50 pages",
+      "8.5 x 11 in"
+     ],
+     "qty": 50,
+     "regularCents": 36104,
+     "accountCents": 28883
+    },
+    {
+     "options": [
+      "50 pages",
+      "8.5 x 11 in"
+     ],
+     "qty": 100,
+     "regularCents": 44357,
+     "accountCents": 35486
+    },
+    {
+     "options": [
+      "50 pages",
+      "8.5 x 11 in"
+     ],
+     "qty": 250,
+     "regularCents": 69113,
+     "accountCents": 55290
+    },
+    {
+     "options": [
+      "50 pages",
+      "8.5 x 11 in"
+     ],
+     "qty": 500,
+     "regularCents": 117285,
+     "accountCents": 93828
+    },
+    {
+     "options": [
+      "50 pages",
+      "8.5 x 11 in"
+     ],
+     "qty": 1000,
+     "regularCents": 216570,
+     "accountCents": 173256
+    }
+   ]
+  },
+  {
+   "slug": "wall-calendars",
+   "category": "calendars",
+   "name": "Wall Calendar 8.5 x 11",
+   "material": "Gloss text, saddle stitched, 1 hole",
+   "mode": "batch",
+   "colours": [],
+   "turnaround": "4 - 6 Business Days",
+   "sourceUrl": "https://sinalite.com/en_ca/print-products/calendars/80lb-gloss-text.html",
+   "optionLabels": [
+    "Paper",
+    "Cover"
+   ],
+   "variants": [
+    {
+     "options": [
+      "80lb gloss",
+      "28 pg self cover"
+     ],
+     "qty": 25,
+     "regularCents": 44013,
+     "accountCents": 39612
+    },
+    {
+     "options": [
+      "80lb gloss",
+      "24 pg + cover"
+     ],
+     "qty": 25,
+     "regularCents": 48827,
+     "accountCents": 43944
+    },
+    {
+     "options": [
+      "80lb gloss",
+      "28 pg self cover"
+     ],
+     "qty": 50,
+     "regularCents": 50201,
+     "accountCents": 45181
+    },
+    {
+     "options": [
+      "80lb gloss",
+      "24 pg + cover"
+     ],
+     "qty": 50,
+     "regularCents": 55704,
+     "accountCents": 50134
+    },
+    {
+     "options": [
+      "80lb gloss",
+      "28 pg self cover"
+     ],
+     "qty": 100,
+     "regularCents": 67395,
+     "accountCents": 60656
+    },
+    {
+     "options": [
+      "80lb gloss",
+      "24 pg + cover"
+     ],
+     "qty": 100,
+     "regularCents": 75647,
+     "accountCents": 68082
+    },
+    {
+     "options": [
+      "80lb gloss",
+      "28 pg self cover"
+     ],
+     "qty": 250,
+     "regularCents": 101780,
+     "accountCents": 91602
+    },
+    {
+     "options": [
+      "80lb gloss",
+      "24 pg + cover"
+     ],
+     "qty": 250,
+     "regularCents": 115533,
+     "accountCents": 103980
+    },
+    {
+     "options": [
+      "80lb gloss",
+      "28 pg self cover"
+     ],
+     "qty": 500,
+     "regularCents": 174675,
+     "accountCents": 157208
+    },
+    {
+     "options": [
+      "80lb gloss",
+      "24 pg + cover"
+     ],
+     "qty": 500,
+     "regularCents": 177430,
+     "accountCents": 159687
+    },
+    {
+     "options": [
+      "80lb gloss",
+      "28 pg self cover"
+     ],
+     "qty": 1000,
+     "regularCents": 243490,
+     "accountCents": 219141
+    },
+    {
+     "options": [
+      "80lb gloss",
+      "24 pg + cover"
+     ],
+     "qty": 1000,
+     "regularCents": 289660,
+     "accountCents": 260694
+    },
+    {
+     "options": [
+      "100lb gloss",
+      "28 pg self cover"
+     ],
+     "qty": 25,
+     "regularCents": 44700,
+     "accountCents": 40230
+    },
+    {
+     "options": [
+      "100lb gloss",
+      "24 pg + cover"
+     ],
+     "qty": 25,
+     "regularCents": 49515,
+     "accountCents": 44563
+    },
+    {
+     "options": [
+      "100lb gloss",
+      "28 pg self cover"
+     ],
+     "qty": 50,
+     "regularCents": 50201,
+     "accountCents": 45181
+    },
+    {
+     "options": [
+      "100lb gloss",
+      "24 pg + cover"
+     ],
+     "qty": 50,
+     "regularCents": 56390,
+     "accountCents": 50751
+    },
+    {
+     "options": [
+      "100lb gloss",
+      "28 pg self cover"
+     ],
+     "qty": 100,
+     "regularCents": 68082,
+     "accountCents": 61274
+    },
+    {
+     "options": [
+      "100lb gloss",
+      "24 pg + cover"
+     ],
+     "qty": 100,
+     "regularCents": 76335,
+     "accountCents": 68701
+    },
+    {
+     "options": [
+      "100lb gloss",
+      "28 pg self cover"
+     ],
+     "qty": 250,
+     "regularCents": 102467,
+     "accountCents": 92220
+    },
+    {
+     "options": [
+      "100lb gloss",
+      "24 pg + cover"
+     ],
+     "qty": 250,
+     "regularCents": 116220,
+     "accountCents": 104598
+    },
+    {
+     "options": [
+      "100lb gloss",
+      "28 pg self cover"
+     ],
+     "qty": 500,
+     "regularCents": 177285,
+     "accountCents": 159557
+    },
+    {
+     "options": [
+      "100lb gloss",
+      "24 pg + cover"
+     ],
+     "qty": 500,
+     "regularCents": 178115,
+     "accountCents": 160304
+    },
+    {
+     "options": [
+      "100lb gloss",
+      "28 pg self cover"
+     ],
+     "qty": 1000,
+     "regularCents": 234960,
+     "accountCents": 211464
+    },
+    {
+     "options": [
+      "100lb gloss",
+      "24 pg + cover"
+     ],
+     "qty": 1000,
+     "regularCents": 299910,
+     "accountCents": 269919
+    }
+   ]
+  },
+  {
+   "slug": "stickers-square-cut",
+   "category": "stickers",
+   "name": "Square-Cut Stickers",
+   "material": "60lb label stock, slit back",
+   "mode": "batch",
+   "colours": [],
+   "turnaround": "4 - 5 Business Days",
+   "sourceUrl": "https://sinalite.com/en_ca/packaging/roll-labels/60lb-slit-back-label.html",
+   "optionLabels": [
+    "Size"
+   ],
+   "variants": [
+    {
+     "options": [
+      "2 x 3.5 in"
+     ],
+     "qty": 100,
+     "regularCents": 3912,
+     "accountCents": 3130
+    },
+    {
+     "options": [
+      "2 x 3.5 in"
+     ],
+     "qty": 250,
+     "regularCents": 4610,
+     "accountCents": 3688
+    },
+    {
+     "options": [
+      "2 x 3.5 in"
+     ],
+     "qty": 500,
+     "regularCents": 5820,
+     "accountCents": 4656
+    },
+    {
+     "options": [
+      "2 x 3.5 in"
+     ],
+     "qty": 1000,
+     "regularCents": 8170,
+     "accountCents": 6536
+    },
+    {
+     "options": [
+      "2 x 4 in"
+     ],
+     "qty": 100,
+     "regularCents": 4147,
+     "accountCents": 3318
+    },
+    {
+     "options": [
+      "2 x 4 in"
+     ],
+     "qty": 250,
+     "regularCents": 5200,
+     "accountCents": 4160
+    },
+    {
+     "options": [
+      "2 x 4 in"
+     ],
+     "qty": 500,
+     "regularCents": 6930,
+     "accountCents": 5544
+    },
+    {
+     "options": [
+      "2 x 4 in"
+     ],
+     "qty": 1000,
+     "regularCents": 10520,
+     "accountCents": 8416
+    },
+    {
+     "options": [
+      "2 x 8 in"
+     ],
+     "qty": 100,
+     "regularCents": 4852,
+     "accountCents": 3882
+    },
+    {
+     "options": [
+      "2 x 8 in"
+     ],
+     "qty": 250,
+     "regularCents": 6963,
+     "accountCents": 5570
+    },
+    {
+     "options": [
+      "2 x 8 in"
+     ],
+     "qty": 500,
+     "regularCents": 10460,
+     "accountCents": 8368
+    },
+    {
+     "options": [
+      "2 x 8 in"
+     ],
+     "qty": 1000,
+     "regularCents": 17580,
+     "accountCents": 14064
+    },
+    {
+     "options": [
+      "3 x 4 in"
+     ],
+     "qty": 100,
+     "regularCents": 4382,
+     "accountCents": 3506
+    },
+    {
+     "options": [
+      "3 x 4 in"
+     ],
+     "qty": 250,
+     "regularCents": 5788,
+     "accountCents": 4630
+    },
+    {
+     "options": [
+      "3 x 4 in"
+     ],
+     "qty": 500,
+     "regularCents": 8110,
+     "accountCents": 6488
+    },
+    {
+     "options": [
+      "3 x 4 in"
+     ],
+     "qty": 1000,
+     "regularCents": 12870,
+     "accountCents": 10296
+    },
+    {
+     "options": [
+      "3.5 x 3.5 in"
+     ],
+     "qty": 100,
+     "regularCents": 4382,
+     "accountCents": 3506
+    },
+    {
+     "options": [
+      "3.5 x 3.5 in"
+     ],
+     "qty": 250,
+     "regularCents": 5788,
+     "accountCents": 4630
+    },
+    {
+     "options": [
+      "3.5 x 3.5 in"
+     ],
+     "qty": 500,
+     "regularCents": 8110,
+     "accountCents": 6488
+    },
+    {
+     "options": [
+      "3.5 x 3.5 in"
+     ],
+     "qty": 1000,
+     "regularCents": 12870,
+     "accountCents": 10296
+    },
+    {
+     "options": [
+      "4 x 4 in"
+     ],
+     "qty": 100,
+     "regularCents": 4852,
+     "accountCents": 3882
+    },
+    {
+     "options": [
+      "4 x 4 in"
+     ],
+     "qty": 250,
+     "regularCents": 6963,
+     "accountCents": 5570
+    },
+    {
+     "options": [
+      "4 x 4 in"
+     ],
+     "qty": 500,
+     "regularCents": 10460,
+     "accountCents": 8368
+    },
+    {
+     "options": [
+      "4 x 4 in"
+     ],
+     "qty": 1000,
+     "regularCents": 17580,
+     "accountCents": 14064
+    },
+    {
+     "options": [
+      "4 x 6 in"
+     ],
+     "qty": 100,
+     "regularCents": 5323,
+     "accountCents": 4258
+    },
+    {
+     "options": [
+      "4 x 6 in"
+     ],
+     "qty": 250,
+     "regularCents": 8140,
+     "accountCents": 6512
+    },
+    {
+     "options": [
+      "4 x 6 in"
+     ],
+     "qty": 500,
+     "regularCents": 12810,
+     "accountCents": 10248
+    },
+    {
+     "options": [
+      "4 x 6 in"
+     ],
+     "qty": 1000,
+     "regularCents": 22160,
+     "accountCents": 17728
+    },
+    {
+     "options": [
+      "5.5 x 8.5 in"
+     ],
+     "qty": 100,
+     "regularCents": 6264,
+     "accountCents": 5011
+    },
+    {
+     "options": [
+      "5.5 x 8.5 in"
+     ],
+     "qty": 250,
+     "regularCents": 10490,
+     "accountCents": 8392
+    },
+    {
+     "options": [
+      "5.5 x 8.5 in"
+     ],
+     "qty": 500,
+     "regularCents": 17515,
+     "accountCents": 14012
+    },
+    {
+     "options": [
+      "5.5 x 8.5 in"
+     ],
+     "qty": 1000,
+     "regularCents": 31570,
+     "accountCents": 25256
+    },
+    {
+     "options": [
+      "5 x 7 in"
+     ],
+     "qty": 100,
+     "regularCents": 6264,
+     "accountCents": 5011
+    },
+    {
+     "options": [
+      "5 x 7 in"
+     ],
+     "qty": 250,
+     "regularCents": 10490,
+     "accountCents": 8392
+    },
+    {
+     "options": [
+      "5 x 7 in"
+     ],
+     "qty": 500,
+     "regularCents": 17515,
+     "accountCents": 14012
+    },
+    {
+     "options": [
+      "5 x 7 in"
+     ],
+     "qty": 1000,
+     "regularCents": 31570,
+     "accountCents": 25256
+    },
+    {
+     "options": [
+      "6 x 9 in"
+     ],
+     "qty": 100,
+     "regularCents": 9073,
+     "accountCents": 7258
+    },
+    {
+     "options": [
+      "6 x 9 in"
+     ],
+     "qty": 250,
+     "regularCents": 17515,
+     "accountCents": 14012
+    },
+    {
+     "options": [
+      "6 x 9 in"
+     ],
+     "qty": 500,
+     "regularCents": 31565,
+     "accountCents": 25252
+    },
+    {
+     "options": [
+      "6 x 9 in"
+     ],
+     "qty": 1000,
+     "regularCents": 59790,
+     "accountCents": 47832
+    },
+    {
+     "options": [
+      "8.5 x 2.75 in"
+     ],
+     "qty": 100,
+     "regularCents": 5323,
+     "accountCents": 4258
+    },
+    {
+     "options": [
+      "8.5 x 2.75 in"
+     ],
+     "qty": 250,
+     "regularCents": 8140,
+     "accountCents": 6512
+    },
+    {
+     "options": [
+      "8.5 x 2.75 in"
+     ],
+     "qty": 500,
+     "regularCents": 12810,
+     "accountCents": 10248
+    },
+    {
+     "options": [
+      "8.5 x 2.75 in"
+     ],
+     "qty": 1000,
+     "regularCents": 22160,
+     "accountCents": 17728
+    },
+    {
+     "options": [
+      "8.5 x 3.667 in"
+     ],
+     "qty": 100,
+     "regularCents": 6264,
+     "accountCents": 5011
+    },
+    {
+     "options": [
+      "8.5 x 3.667 in"
+     ],
+     "qty": 250,
+     "regularCents": 10490,
+     "accountCents": 8392
+    },
+    {
+     "options": [
+      "8.5 x 3.667 in"
+     ],
+     "qty": 500,
+     "regularCents": 17515,
+     "accountCents": 14012
+    },
+    {
+     "options": [
+      "8.5 x 3.667 in"
+     ],
+     "qty": 1000,
+     "regularCents": 31570,
+     "accountCents": 25256
+    },
+    {
+     "options": [
+      "8.5 x 11 in"
+     ],
+     "qty": 100,
+     "regularCents": 9073,
+     "accountCents": 7258
+    },
+    {
+     "options": [
+      "8.5 x 11 in"
+     ],
+     "qty": 250,
+     "regularCents": 17515,
+     "accountCents": 14012
+    },
+    {
+     "options": [
+      "8.5 x 11 in"
+     ],
+     "qty": 500,
+     "regularCents": 31565,
+     "accountCents": 25252
+    },
+    {
+     "options": [
+      "8.5 x 11 in"
+     ],
+     "qty": 1000,
+     "regularCents": 59790,
+     "accountCents": 47832
+    },
+    {
+     "options": [
+      "11 x 4.25 in"
+     ],
+     "qty": 100,
+     "regularCents": 6264,
+     "accountCents": 5011
+    },
+    {
+     "options": [
+      "11 x 4.25 in"
+     ],
+     "qty": 250,
+     "regularCents": 10490,
+     "accountCents": 8392
+    },
+    {
+     "options": [
+      "11 x 4.25 in"
+     ],
+     "qty": 500,
+     "regularCents": 17515,
+     "accountCents": 14012
+    },
+    {
+     "options": [
+      "11 x 4.25 in"
+     ],
+     "qty": 1000,
+     "regularCents": 31570,
+     "accountCents": 25256
+    }
+   ]
+  },
+  {
+   "slug": "stickers-cut-to-shape",
+   "category": "stickers",
+   "name": "Cut-to-Shape Vinyl Decals",
+   "material": "White vinyl, permanent or removable",
+   "mode": "quote",
+   "colours": [],
+   "turnaround": "5 - 7 Business Days",
+   "sourceUrl": "https://sinalite.com/en_ca/decals/cut-to-shape/white-vinyl-permanent.html",
+   "optionLabels": [
+    "Adhesive"
+   ],
+   "variants": []
+  },
+  {
+   "slug": "tote-bags",
+   "category": "bags",
+   "name": "Cotton Tote Bags",
+   "material": "Cotton",
+   "mode": "quote",
+   "colours": [],
+   "turnaround": "Confirmed with quote",
+   "sourceUrl": "https://sinalite.com/en_ca/promotional-products.html",
+   "optionLabels": [],
+   "variants": []
+  }
+ ]
+}
